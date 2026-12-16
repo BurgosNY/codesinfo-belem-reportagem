@@ -1,0 +1,6 @@
+indicador,periodo,recorte,valor,unidade,status,fonte
+Eletricidade em data centers,2024,Mundo,415,TWh,estimativa,https://www.iea.org/reports/energy-and-ai/executive-summary
+Eletricidade em data centers,2030,Mundo,945,TWh,projecao_cenario_base,https://www.iea.org/reports/energy-and-ai/executive-summary
+Instalacoes em operacao,2026,Brasil,535,instalacoes,levantamento,https://cetic.br/pt/noticia/estudo-inedito-mapeia-535-i-data-centers-i-em-operacao-no-brasil-concentrados-em-128-municipios/
+Instalacoes em operacao,2026,Sao Paulo,168,instalacoes,levantamento,https://cetic.br/pt/noticia/estudo-inedito-mapeia-535-i-data-centers-i-em-operacao-no-brasil-concentrados-em-128-municipios/
+Capacidade inicial,2026,BEL1,7.5,MW,anuncio_do_operador,https://eleadatacenters.com/datacenters/bel1-belem/

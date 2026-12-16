@@ -1,0 +1,13 @@
+:root{background:#f2f0db;color:#223923;--ink:#243b23;--accent:#294c2b;--muted:#4b5d45;--line:#9ca582;--bg:#f2f0db;--card:#e4e8cb;--lime:#eff69a;--dark:#28462a}
+header.mast{background:var(--dark);color:var(--lime);gap:1rem}.mast a{color:var(--lime);font-weight:700}.mast nav{display:flex;gap:.85rem;align-items:center}.mast .tip-brand{font:900 clamp(1.22rem,3.4vw,1.85rem)/1 Impact,"Arial Narrow",sans-serif;letter-spacing:.025em;border-bottom:1px solid currentColor;padding-bottom:.05rem}.tip-brand span{font:700 .7rem system-ui;border:0;padding-left:.25rem;letter-spacing:.015em}
+.hero{padding:min(12vw,7.5rem) 0 clamp(2.2rem,6vw,4.4rem)}.hero h1,.reproduzir h1{font:950 clamp(3.7rem,12vw,10.2rem)/.86 system-ui,sans-serif;letter-spacing:-.095em;text-transform:uppercase;color:var(--dark);margin:.75rem 0 1.5rem}.hero h1 span{background:var(--lime);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .12em .04em .04em}.dek{color:#344b31}.tag{color:#38613a}.down{color:#234b2b}.map{background:var(--card);border-color:#728369}.map-head h2{color:#243e27}.map-head p{color:#622a0d}.map-tools label,.map figcaption{color:#3d573e}.land{fill:#b4c39f;stroke:#506b4e}.land.selected{fill:#879977;stroke:#31563a}.uf-label{fill:#293b2d;stroke:#e4e8cb}.map-tools select,.step button,#ranks button{background:#f4f1d5;color:#1e442b;border-color:#71886e}.step p:not(.tag),.method p,.table-area>p:not(.tag){color:#253b27}.step strong{color:#963e16}.dot,#ranks .bar{background:#be602a}.map figcaption{border-color:#a5af91}.data-call{display:inline-block;padding:.58rem .85rem;background:var(--lime);border:1px solid #87a05d;border-radius:.15rem;font-weight:750}.method pre{white-space:pre-wrap;background:#e0e6c9;color:#223923;padding:1rem;overflow:auto;border:1px solid #9baa80}.reproduzir h1{font-size:clamp(3.3rem,10vw,7.2rem)}.reproduzir ul,.reproduzir ol{padding-left:1.4rem}.reproduzir li{margin-bottom:.6rem}.reproduzir h2{margin-top:2rem}.tipiti thead,footer{color:#4b5d45}.reproduzir p{max-width:50rem}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #7a3c1a}
+@media(max-width:550px){.mast nav{gap:.45rem}.mast nav a{font-size:.73rem}.tip-brand span{display:none}.hero h1{font-size:clamp(3.5rem,13vw,5.9rem)}}
+
+/* Faixa dentro da altura do texto, sem pintar a linha anterior. */
+.hero h1{line-height:.94}
+.hero h1 span{
+ background:linear-gradient(transparent 23%,var(--lime) 23%,var(--lime) 88%,transparent 88%);
+ padding:0 .06em 0 .015em;
+}
+.territory-footprint{pointer-events:none}
+#area-key:not([hidden]){display:inline-block;font-weight:700;padding-left:.45rem}

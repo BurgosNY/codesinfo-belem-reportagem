@@ -1,0 +1,108 @@
+{
+  "periodo_utc": [
+    "2026-01-01",
+    "2026-12-09"
+  ],
+  "data_coleta": "2026-12-10",
+  "totais_esperados": {
+    "brasil": 141310,
+    "amazonia_legal": 95684,
+    "ti": 9367,
+    "uc": 11712,
+    "quilombos": 464,
+    "uniao": 20749,
+    "duas_ou_mais": 794
+  },
+  "arquivos": [
+    {
+      "insumo": "legal.zip",
+      "bytes": 3982132,
+      "sha256": "76bb6e19016997f6dbda8b4dda49eb9f1c8f9eb7e6fdb353be0daa7156156e54"
+    },
+    {
+      "insumo": "states-ne.json",
+      "bytes": 40726851,
+      "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5"
+    },
+    {
+      "insumo": "ti-sgb.geojson",
+      "bytes": 69932871,
+      "sha256": "7e9d545aa4764a4c8e7baba52b1e984098bed6502a6a50396f9fd61e4d1acd70"
+    },
+    {
+      "insumo": "qui.geojson",
+      "bytes": 7105809,
+      "sha256": "a1b997d78722861ae049e6356f14657a62729efcc3271253b5e8bde6eb8acf89"
+    },
+    {
+      "insumo": "uc-ids-19.json",
+      "bytes": 4332,
+      "sha256": "ad511227eeecaa444ccb82cd8bf7d81d9d4f264441fbaa0dd6743f4d29acdfda"
+    },
+    {
+      "insumo": "uc-ibama-ampliado.geojson",
+      "bytes": 65131066,
+      "sha256": "521036d81ab56006d279e6c0d26e487cc94feae00d93f3f243afd4a461f5e134"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202601.csv",
+      "bytes": 13586384,
+      "sha256": "d497f7c85bcd0c3a3efa3b4ed2309734fa12b5128b8850127d2ef544a889bf71"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202602.csv",
+      "bytes": 6747588,
+      "sha256": "62dab291af922c71f2bb1378148ef4b8949863ac312832deacd693a29c2f94e1"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202603.csv",
+      "bytes": 6832706,
+      "sha256": "c5253b7f00be76ca5d9d4e56bfd3544f5607dc1bfd6d9532ad79aa85bbcd83a7"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202604.csv",
+      "bytes": 5032753,
+      "sha256": "f5f148015c66e6af18b8878f535b8b3d35556a56a77df955b896c478594f999c"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202605.csv",
+      "bytes": 13082300,
+      "sha256": "352d625a68a75c2857e48ddc279a19f5ee29668ecfe874e52d32ceb7e8993754"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202606.csv",
+      "bytes": 21025265,
+      "sha256": "cc446e981774db3e3ac61dc7efcace43af22c754da035b572244b8f4451c57da"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202607.csv",
+      "bytes": 25345226,
+      "sha256": "8ef86ddfe417b9fb719f34a0ddb7efdca10425dddffdc9aa84c337b9cfe784d9"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202608.csv",
+      "bytes": 103708076,
+      "sha256": "4574013b15b785f42078fe72dfa73b0b48a773666e88025ebe5ef440cc3694da"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202609.csv",
+      "bytes": 123024987,
+      "sha256": "69ecef072d0e0db63698f7e3adc101cd68f593294eefc3dcd97eeaf554bd0248"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202610.csv",
+      "bytes": 144148591,
+      "sha256": "e8e09447152280c85935c83d65d818900593246070c96fbac61260a6ba94b64f"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202611.csv",
+      "bytes": 90018006,
+      "sha256": "bcbd2cb51d87e7eab810fe329d117cee4fd6e29962e9de298d25a4a0bcee2de9"
+    },
+    {
+      "insumo": "csv/focos_mensal_br_202612.csv",
+      "bytes": 15207266,
+      "sha256": "db262d4140d59f320a7042036e8e38aac32b18a77f07988adb6c944791e960e1"
+    }
+  ]
+}
